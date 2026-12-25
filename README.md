@@ -1,10 +1,10 @@
 # Maqai S1: benchmark results
 
-Predictions and scores of **Maqai S1** (36ZERO Vision GmbH) on three public benchmarks for long texts. All 10,174 answers come from one system with the same settings, run in December 2026.
+Predictions and scores of **Maqai S1** (36ZERO Vision GmbH) on three public benchmarks for long texts. All 10,674 answers come from one system with the same settings, run in December 2026.
 
 | Benchmark | Questions | Result | Folder |
 |---|---|---|---|
-| [BABILong](https://github.com/booydar/babilong), qa1 to qa5, 0k to 1M | 6,000 | 95.2 at 0k, 60.8 at 1M, mean of all lengths 78.8 | `babilong/` |
+| [BABILong](https://github.com/booydar/babilong), qa1 to qa5, 0k to 10M | 6,500 | 95.2 at 0k, 60.8 at 1M, 46.2 at 10M, mean of all lengths 76.2 | `babilong/` |
 | [LongBench v2](https://github.com/THUDM/LongBench) | 503 | 63.8 | `longbench_v2/` |
 | [MemoryAgentBench](https://github.com/HUST-AI-HYZ/MemoryAgentBench), all four tracks | 3,671 | 66.2 overall, averaged as in Table 3 of the paper | `memoryagentbench/` |
 
