@@ -1,0 +1,341 @@
+{
+ "babilong_samples": 100,
+ "scores": {
+  "babilong": {
+   "questions": 6000,
+   "left": [],
+   "table": {
+    "qa1": {
+     "0k": 100.0,
+     "1k": 98.0,
+     "2k": 96.0,
+     "4k": 97.0,
+     "8k": 92.0,
+     "16k": 94.0,
+     "32k": 97.0,
+     "64k": 94.0,
+     "128k": 88.0,
+     "256k": 85.0,
+     "512k": 88.0,
+     "1M": 81.0
+    },
+    "qa2": {
+     "0k": 91.0,
+     "1k": 78.0,
+     "2k": 84.0,
+     "4k": 78.0,
+     "8k": 80.0,
+     "16k": 70.0,
+     "32k": 68.0,
+     "64k": 51.0,
+     "128k": 49.0,
+     "256k": 27.0,
+     "512k": 18.0,
+     "1M": 7.0
+    },
+    "qa3": {
+     "0k": 92.0,
+     "1k": 86.0,
+     "2k": 81.0,
+     "4k": 72.0,
+     "8k": 69.0,
+     "16k": 63.0,
+     "32k": 49.0,
+     "64k": 44.0,
+     "128k": 34.0,
+     "256k": 36.0,
+     "512k": 28.0,
+     "1M": 27.0
+    },
+    "qa4": {
+     "0k": 100.0,
+     "1k": 99.0,
+     "2k": 99.0,
+     "4k": 98.0,
+     "8k": 100.0,
+     "16k": 96.0,
+     "32k": 100.0,
+     "64k": 98.0,
+     "128k": 99.0,
+     "256k": 99.0,
+     "512k": 97.0,
+     "1M": 100.0
+    },
+    "qa5": {
+     "0k": 93.0,
+     "1k": 88.0,
+     "2k": 89.0,
+     "4k": 90.0,
+     "8k": 87.0,
+     "16k": 86.0,
+     "32k": 87.0,
+     "64k": 85.0,
+     "128k": 85.0,
+     "256k": 84.0,
+     "512k": 85.0,
+     "1M": 89.0
+    },
+    "avg": {
+     "0k": 95.2,
+     "1k": 89.8,
+     "2k": 89.8,
+     "4k": 87.0,
+     "8k": 85.6,
+     "16k": 81.8,
+     "32k": 80.2,
+     "64k": 74.4,
+     "128k": 71.0,
+     "256k": 66.2,
+     "512k": 63.2,
+     "1M": 60.8
+    }
+   }
+  },
+  "lbv2": {
+   "questions": 503,
+   "left": 0,
+   "without_letter": 0,
+   "table": {
+    "Overall": 63.8,
+    "Easy": 74.0,
+    "Hard": 57.6,
+    "Short": 65.6,
+    "Medium": 62.3,
+    "Long": 63.9
+   },
+   "domains": {
+    "Code Repository Understanding": "35/50",
+    "Long In-context Learning": "58/81",
+    "Long Structured Data Understanding": "24/33",
+    "Long-dialogue History Understanding": "30/39",
+    "Multi-Document QA": "66/125",
+    "Single-Document QA": "108/175"
+   }
+  },
+  "mab": {
+   "questions": 3671,
+   "left": [],
+   "table": {
+    "Eventqa_128k": {
+     "questions": 500,
+     "exact_match": 84.6,
+     "f1": 95.55,
+     "substring_exact_match": 96.8,
+     "rougeL_f1": 95.5,
+     "rougeL_recall": 98.39,
+     "rougeLsum_f1": 95.5,
+     "rougeLsum_recall": 98.39,
+     "eventqa_recall": 96.8
+    },
+    "Eventqa_64k": {
+     "questions": 500,
+     "exact_match": 87.0,
+     "f1": 96.93,
+     "substring_exact_match": 99.2,
+     "rougeL_f1": 96.85,
+     "rougeL_recall": 99.63,
+     "rougeLsum_f1": 96.85,
+     "rougeLsum_recall": 99.63,
+     "eventqa_recall": 99.2
+    },
+    "Eventqa_full": {
+     "questions": 500,
+     "exact_match": 77.6,
+     "f1": 94.05,
+     "substring_exact_match": 97.6,
+     "rougeL_f1": 93.81,
+     "rougeL_recall": 98.66,
+     "rougeLsum_f1": 93.81,
+     "rougeLsum_recall": 98.66,
+     "eventqa_recall": 97.6
+    },
+    "Longmemeval_s_star": {
+     "questions": 300,
+     "exact_match": 18.33,
+     "f1": 46.56,
+     "substring_exact_match": 54.67,
+     "rougeL_f1": 47.9,
+     "rougeL_recall": 66.3,
+     "rougeLsum_f1": 47.9,
+     "rougeLsum_recall": 66.3
+    },
+    "Ruler_qa1_197k": {
+     "questions": 100,
+     "exact_match": 59.0,
+     "f1": 77.07,
+     "substring_exact_match": 96.0,
+     "rougeL_f1": 78.0,
+     "rougeL_recall": 96.2,
+     "rougeLsum_f1": 78.0,
+     "rougeLsum_recall": 96.2
+    },
+    "Ruler_qa2_421k": {
+     "questions": 100,
+     "exact_match": 54.0,
+     "f1": 72.7,
+     "substring_exact_match": 80.0,
+     "rougeL_f1": 75.5,
+     "rougeL_recall": 90.02,
+     "rougeLsum_f1": 75.5,
+     "rougeLsum_recall": 90.02
+    },
+    "Factconsolidation_mh_262k": {
+     "questions": 100,
+     "exact_match": 43.0,
+     "f1": 44.83,
+     "substring_exact_match": 44.0,
+     "rougeL_f1": 44.83,
+     "rougeL_recall": 45.17,
+     "rougeLsum_f1": 44.83,
+     "rougeLsum_recall": 45.17
+    },
+    "Factconsolidation_mh_32k": {
+     "questions": 100,
+     "exact_match": 77.0,
+     "f1": 77.0,
+     "substring_exact_match": 77.0,
+     "rougeL_f1": 77.0,
+     "rougeL_recall": 77.0,
+     "rougeLsum_f1": 77.0,
+     "rougeLsum_recall": 77.0
+    },
+    "Factconsolidation_mh_64k": {
+     "questions": 100,
+     "exact_match": 67.0,
+     "f1": 67.0,
+     "substring_exact_match": 67.0,
+     "rougeL_f1": 67.0,
+     "rougeL_recall": 67.0,
+     "rougeLsum_f1": 67.0,
+     "rougeLsum_recall": 67.0
+    },
+    "Factconsolidation_mh_6k": {
+     "questions": 100,
+     "exact_match": 86.0,
+     "f1": 87.8,
+     "substring_exact_match": 89.0,
+     "rougeL_f1": 87.8,
+     "rougeL_recall": 89.0,
+     "rougeLsum_f1": 87.8,
+     "rougeLsum_recall": 89.0
+    },
+    "Factconsolidation_sh_262k": {
+     "questions": 100,
+     "exact_match": 93.0,
+     "f1": 93.5,
+     "substring_exact_match": 93.0,
+     "rougeL_f1": 93.5,
+     "rougeL_recall": 93.5,
+     "rougeLsum_f1": 93.5,
+     "rougeLsum_recall": 93.5
+    },
+    "Factconsolidation_sh_32k": {
+     "questions": 100,
+     "exact_match": 97.0,
+     "f1": 97.0,
+     "substring_exact_match": 97.0,
+     "rougeL_f1": 97.0,
+     "rougeL_recall": 97.0,
+     "rougeLsum_f1": 97.0,
+     "rougeLsum_recall": 97.0
+    },
+    "Factconsolidation_sh_64k": {
+     "questions": 100,
+     "exact_match": 98.0,
+     "f1": 98.0,
+     "substring_exact_match": 98.0,
+     "rougeL_f1": 98.0,
+     "rougeL_recall": 98.0,
+     "rougeLsum_f1": 98.0,
+     "rougeLsum_recall": 98.0
+    },
+    "Factconsolidation_sh_6k": {
+     "questions": 100,
+     "exact_match": 100.0,
+     "f1": 100.0,
+     "substring_exact_match": 100.0,
+     "rougeL_f1": 100.0,
+     "rougeL_recall": 100.0,
+     "rougeLsum_f1": 100.0,
+     "rougeLsum_recall": 100.0
+    },
+    "Detective_QA": {
+     "questions": 71,
+     "exact_match": 0.0,
+     "f1": 16.2,
+     "substring_exact_match": 77.46,
+     "rougeL_f1": 19.73,
+     "rougeL_recall": 88.29,
+     "rougeLsum_f1": 19.73,
+     "rougeLsum_recall": 88.29
+    },
+    "InfBench_sum": {
+     "questions": 100,
+     "exact_match": 0.0,
+     "f1": 39.46,
+     "substring_exact_match": 0.0,
+     "rougeL_f1": 17.17,
+     "rougeL_recall": 18.32,
+     "rougeLsum_f1": 36.51,
+     "rougeLsum_recall": 38.56
+    },
+    "ICL_banking77": {
+     "questions": 100,
+     "exact_match": 0.0,
+     "f1": 64.0,
+     "substring_exact_match": 96.0,
+     "rougeL_f1": 64.0,
+     "rougeL_recall": 96.0,
+     "rougeLsum_f1": 64.0,
+     "rougeLsum_recall": 96.0
+    },
+    "ICL_clinic150": {
+     "questions": 100,
+     "exact_match": 0.0,
+     "f1": 66.67,
+     "substring_exact_match": 100.0,
+     "rougeL_f1": 66.67,
+     "rougeL_recall": 100.0,
+     "rougeLsum_f1": 66.67,
+     "rougeLsum_recall": 100.0
+    },
+    "ICL_nlu": {
+     "questions": 100,
+     "exact_match": 0.0,
+     "f1": 59.33,
+     "substring_exact_match": 89.0,
+     "rougeL_f1": 59.33,
+     "rougeL_recall": 89.0,
+     "rougeLsum_f1": 59.33,
+     "rougeLsum_recall": 89.0
+    },
+    "ICL_trec_coarse": {
+     "questions": 100,
+     "exact_match": 0.0,
+     "f1": 64.0,
+     "substring_exact_match": 96.0,
+     "rougeL_f1": 64.0,
+     "rougeL_recall": 96.0,
+     "rougeLsum_f1": 64.0,
+     "rougeLsum_recall": 96.0
+    },
+    "ICL_trec_fine": {
+     "questions": 100,
+     "exact_match": 0.0,
+     "f1": 48.67,
+     "substring_exact_match": 73.0,
+     "rougeL_f1": 48.67,
+     "rougeL_recall": 73.0,
+     "rougeLsum_f1": 48.67,
+     "rougeLsum_recall": 73.0
+    },
+    "Recsys_redial_full": {
+     "questions": 200,
+     "recsys_recall@1": 4.08,
+     "recsys_recall@5": 13.5,
+     "recsys_recall@10": 18.75
+    }
+   }
+  }
+ }
+}
